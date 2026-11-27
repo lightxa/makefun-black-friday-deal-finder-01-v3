@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Deal Detective — 30 Verified Black Friday Deals, 8 Stores</title>
+<meta name="description" content="Every Black Friday deal on this page was checked price by price on 28 Nov 2026, with the source and the evidence for each verdict.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">Black Friday · 28 November 2026</p>
+  <h1>The Deal Detective</h1>
+  <p class="tagline">Thirty deals, each one checked against the store or a deals source that names the store, with the evidence for the verdict on the card. No inflated "was" prices, no guesswork.</p>
+  <p class="checked">All prices checked <strong id="checked-day">28 Nov 2026</strong>. Prices move fast during Black Friday; always confirm the price on the store page before you buy.</p>
+</header>
+
+<section class="controls" aria-label="Search and filter deals">
+  <div class="row search-row">
+    <label class="grow">Search
+      <input id="f-q" type="search" placeholder="Try “OLED”, “Dyson”, “Sony”…" autocomplete="off">
+    </label>
+    <label>Sort by
+      <select id="f-sort">
+        <option value="score">Best Deal Score</option>
+        <option value="off">Biggest discount</option>
+        <option value="save">Biggest saving</option>
+        <option value="low">Lowest price</option>
+        <option value="high">Highest price</option>
+      </select>
+    </label>
+    <button id="reset" type="button" class="btn ghost">Clear all</button>
+  </div>
+  <div class="row">
+    <label>Category
+      <select id="f-cat"><option value="All">All categories</option></select>
+    </label>
+    <label>Store
+      <select id="f-store"><option value="All">All stores</option></select>
+    </label>
+    <label>Verdict
+      <select id="f-verdict"><option value="All">Any verdict</option></select>
+    </label>
+    <label>At least
+      <select id="f-off">
+        <option value="0">Any discount</option>
+        <option value="20">20% off</option>
+        <option value="30">30% off</option>
+        <option value="40">40% off</option>
+        <option value="50">50% off</option>
+      </select>
+    </label>
+  </div>
+</section>
+
+<p id="stats" class="stats" aria-live="polite"></p>
+<p id="count" class="count" aria-live="polite"></p>
+
+<main id="grid" class="grid" aria-live="polite"></main>
+
+<div id="empty" class="empty" hidden>
+  <h2>No case matches</h2>
+  <p>No deal on this page fits those filters. Loosen the discount or clear the search and try again.</p>
+</div>
+
+<section class="method">
+  <h2>How the Detective works</h2>
+  <ol>
+    <li><strong>Check the price.</strong> Every deal was read on the store's own page (Best Buy, Dell, ASUS, Lenovo, Sony, Google Store) or in a deals source that names the store (CNN Underscored, Redmond Pie, Popular Science, Product Bible, The Gadgeteer, PC Guide, Home Automation Weekly), on 28 Nov 2026. The source and date sit on every card.</li>
+    <li><strong>Score it.</strong> Deal Score runs 0–100: discount depth carries it, and the verdict moves it. A new low adds 20, a strong cut adds 10, a fair cut adds nothing, a "watch it" deal loses 15.</li>
+    <li><strong>Call it honestly.</strong> A price that rose into Black Friday, a doorbuster that is gone, or a reference price that is really an "estimated value" gets a <em>Watch it</em> badge, not a celebration. Where a second store's price is verified, the card shows it, so you can compare.</li>
+    <li><strong>Link to the store.</strong> Every "View at" button goes to the product page at that store. This page loads nothing from anywhere else: no trackers, no cookies, no external scripts or fonts.</li>
+  </ol>
+  <h3>What the verdicts mean</h3>
+  <dl>
+    <dt><span class="verdict v-new-low">New low</span></dt><dd>The lowest price the trackers have recorded for that listing.</dd>
+    <dt><span class="verdict v-strong">Strong deal</span></dt><dd>A deep cut on a real list price.</dd>
+    <dt><span class="verdict v-fair">Fair price</span></dt><dd>A real but modest cut.</dd>
+    <dt><span class="verdict v-watch">Watch it</span></dt><dd>The price rose, the reference is inflated, or a cheaper seat exists. Read the evidence before buying.</dd>
+  </dl>
+</section>
+
+<footer>
+  <p>The Deal Detective · 30 deals from 8 stores · Prices checked 28 Nov 2026 · Prices change during the sale; the store page is the final word.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
